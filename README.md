@@ -51,7 +51,7 @@ Các nội dung nghiên cứu nâng cao:
 
 ## Tài liệu nền tảng
 
-- [Mô hình hóa và mô phỏng hệ thống ô tô bằng Powertrain Blockset](https://www.mathworks.com/videos/model-and-simulate-automotive-systems-using-powertrain-blockset-1506349847101.html)
+- [Mô hình hóa và mô phỏng hệ thống ô tô bằng Powertrain Blockset](https://www.mathworks.com/videos/model-and-simulate-automotive-systems-using-powertrain-blockset-1506349847101.html) ([Bản dịch tiếng Việt đầy đủ](docs/video-powertrain-blockset-vi.md) | [Phụ đề `.srt` tiếng Việt](docs/video-powertrain-blockset-vi.srt))
 - [Chuỗi video Xe điện lai (Hybrid Electric Vehicles) của MathWorks](https://www.mathworks.com/videos/series/hybrid-electric-vehicles.html)
 - [Mô phỏng toàn xe để lựa chọn hệ truyền động điện hóa](https://www.mathworks.com/videos/full-vehicle-simulation-for-electrified-powertrain-selection--1558699980124.html)
 - [Chuỗi bài giảng kỹ thuật về Điều khiển dự báo mô hình (Model Predictive Control Tech Talks)](https://www.mathworks.com/videos/series/understanding-model-predictive-control.html)
