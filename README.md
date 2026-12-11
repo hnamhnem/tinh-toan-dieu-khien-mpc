@@ -51,10 +51,10 @@ Các nội dung nghiên cứu nâng cao:
 
 ## Tài liệu nền tảng
 
-- [Mô hình hóa và mô phỏng hệ thống ô tô bằng Powertrain Blockset](https://www.mathworks.com/videos/model-and-simulate-automotive-systems-using-powertrain-blockset-1506349847101.html) ([Bản dịch tiếng Việt đầy đủ](docs/video-powertrain-blockset-vi.md) | [Phụ đề `.srt` tiếng Việt](docs/video-powertrain-blockset-vi.srt))
-- [Chuỗi video Xe điện lai (Hybrid Electric Vehicles) của MathWorks](https://www.mathworks.com/videos/series/hybrid-electric-vehicles.html)
-- [Mô phỏng toàn xe để lựa chọn hệ truyền động điện hóa](https://www.mathworks.com/videos/full-vehicle-simulation-for-electrified-powertrain-selection--1558699980124.html)
-- [Chuỗi bài giảng kỹ thuật về Điều khiển dự báo mô hình (Model Predictive Control Tech Talks)](https://www.mathworks.com/videos/series/understanding-model-predictive-control.html)
+- [Mô hình hóa và mô phỏng hệ thống ô tô bằng Powertrain Blockset](https://www.mathworks.com/videos/model-and-simulate-automotive-systems-using-powertrain-blockset-1506349847101.html) ([Bản dịch tiếng Việt đầy đủ](docs/video-powertrain-blockset-vi.md))
+- [Chuỗi video Xe điện lai (Hybrid Electric Vehicles) của MathWorks (6 tập)](https://www.mathworks.com/videos/series/hybrid-electric-vehicles.html) ([Bản dịch Tập 1–3](docs/series-hev-part1-3-vi.md) | [Bản dịch Tập 4–6 & File Exchange #72323](docs/series-hev-part4-6-vi.md))
+- [Mô phỏng toàn xe để lựa chọn hệ truyền động điện hóa](https://www.mathworks.com/videos/full-vehicle-simulation-for-electrified-powertrain-selection--1558699980124.html) ([Bản dịch tiếng Việt từ mô tả & bộ slide chính thức 38 trang](docs/video-electrified-powertrain-selection-vi.md))
+- [Chuỗi bài giảng kỹ thuật về Điều khiển dự báo mô hình (Model Predictive Control Tech Talks — 10 phần)](https://www.mathworks.com/videos/series/understanding-model-predictive-control.html) ([Bản dịch Phần 1–7](docs/series-understanding-mpc-part1-7-vi.md) | [Bản dịch Phần 8–10](docs/series-understanding-mpc-part8-10-vi.md))
 - [Tài liệu Model Predictive Control Toolbox](https://www.mathworks.com/help/mpc/)
 
 Tài liệu đọc thêm gợi ý:
